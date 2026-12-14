@@ -58,7 +58,7 @@ DorkHunter fixes that:
 ## Install
 
 ```bash
-git clone https://github.com/<your-username>/DorkHunter.git
+git clone https://github.com/<MrAlexander0007>/DorkHunter.git
 cd DorkHunter
 ```
 
