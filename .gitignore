@@ -1,0 +1,11 @@
+# API keys - NEVER commit
+.env
+
+# Generated reports
+output/
+
+# Python
+__pycache__/
+*.pyc
+.pytest_cache/
+.venv/
