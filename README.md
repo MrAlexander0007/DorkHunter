@@ -1,3 +1,6 @@
+<img width="1280" height="640" alt="image" src="https://github.com/user-attachments/assets/1efcd98d-3eef-4e7b-823a-43ab2609ab4d" />
+
+
 # DorkHunter 🎯
 
 **One target domain in → 367 ready-to-click dorks across 9 engines out,
