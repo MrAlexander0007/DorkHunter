@@ -1,7 +1,6 @@
-<img width="1280" height="640" alt="image" src="https://github.com/user-attachments/assets/1efcd98d-3eef-4e7b-823a-43ab2609ab4d" />
-
-
 # DorkHunter 🎯
+
+![DorkHunter](banner.png)
 
 **One target domain in → 367 ready-to-click dorks across 9 engines out,
 plus real Shodan + GitHub API results in one report.**
@@ -61,7 +60,7 @@ DorkHunter fixes that:
 ## Install
 
 ```bash
-git clone https://github.com/<MrAlexander0007>/DorkHunter.git
+git clone https://github.com/MrAlexander0007/DorkHunter.git
 cd DorkHunter
 ```
 
@@ -135,6 +134,14 @@ FOFA/Censys/ZoomEye need their own separate API keys. So those engines
 give you one-click **Search** links, while Shodan and GitHub (proper
 APIs) return real data automatically.
 
+## Results / Proof of Concept
+
+See [POC.md](POC.md) for a real run with real results — command,
+terminal output, report screenshot, and honest triage
+(including a 0-findings verdict).
+
+![DorkHunter report](report.png)
+
 ## Safety & ethics
 
 - **Authorized targets only.** The tool asks you to confirm
@@ -162,6 +169,17 @@ python3 -m unittest discover -s tests
 - Mobile app dorks (APK/IPA, Firebase, app secrets)
 - FOFA/Censys API support for users who have those keys
 - Export to Burp/HackerOne report helpers
+
+## Support DorkHunter ☕
+
+If DorkHunter helped your recon, you can support its development:
+
+[![PayPal](https://img.shields.io/badge/PayPal-Donate-blue?logo=paypal)](https://www.paypal.com/donate/?business=bhargavkalla1%40gmail.com&currency_code=USD) [![Buy Me a Coffee](https://img.shields.io/badge/Buy%20Me%20a%20Coffee-mralexander-yellow?logo=buymeacoffee)](https://buymeacoffee.com/mralexander)
+
+- **PayPal:** bhargavkalla1@gmail.com — [Donate via PayPal](https://www.paypal.com/donate/?business=bhargavkalla1%40gmail.com&currency_code=USD)
+- **Buy Me a Coffee:** [buymeacoffee.com/mralexander](https://buymeacoffee.com/mralexander)
+
+Every coffee funds more dorks, more engines, and more testing. Thank you! 🙏
 
 ## License
 
