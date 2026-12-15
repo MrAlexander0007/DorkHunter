@@ -192,7 +192,7 @@ responsibly. 🎯
 
 ---
 
-**Created by Alexander** (Bhargav Subrahmanyam) — Cyber Security Engineer,
+**Created by Alexander** — Cyber Security Engineer,
 Bug Bounty Hunter, SOC Analyst.
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-bhargavinfo-blue)](https://www.linkedin.com/in/bhargavinfo/)

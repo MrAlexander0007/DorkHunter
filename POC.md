@@ -103,4 +103,4 @@ clickable Google/X/News dorks in the report are the next manual step.
 
 ---
 
-**Created by Alexander** (Bhargav Subrahmanyam)
+**Created by Alexander**
